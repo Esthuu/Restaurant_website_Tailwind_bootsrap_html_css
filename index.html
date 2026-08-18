@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ember Restaurant</title>
+    <!-- Bootstrap -->
+    <link
+        href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+        rel="stylesheet">
+    <!-- Font Awesome -->
+    <link
+        rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css"
+        integrity="sha512-QeR2VH+lsBE5LSAe1Q5EnTBbe7XTBubt8dG93Y7gidSgdMCr8nVqKcfKAMyN96SV8KDbZVTDXChatu5G2KQGzg=="
+        crossorigin="anonymous"
+        referrerpolicy="no-referrer">
+    <!-- Google Fonts -->
+    <link
+        href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap"
+        rel="stylesheet">
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+    <!-- Tailwind  -->
+     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</head>
+<body>
+<!--Navigation Bar -->
+<nav class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top">
+    <div class="container">
+        <a class="navbar-brand" href="#home"><i class="fa-solid fa-fire"></i>Ember </a>
+        <button
+            class="navbar-toggler"
+            type="button"
+            data-bs-toggle="collapse"
+            data-bs-target="#navMenu"
+        >  <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="navMenu">
+            <ul class="navbar-nav ms-auto">
+                <li class="nav-item">
+                    <a class="nav-link" href="#home">Home</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="#about"> About Us </a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="#menu"> Menu</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="#gallery"> Gallery </a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="#contact"> Contact  </a>
+                </li>
+            </ul>
+        </div>
+    </div>
+</nav>
+
+<!-- Home-->
+<section id="home" class="hero">
+    <div class="container">
+        <div class="hero-content">
+            <p class="welcome">WELCOME TO EMBER</p>
+            <h1> Good Food.<br> <span>Good Moments.</span></h1>
+            <p>Fresh ingredients, delicious flavours and a comfortable place to enjoy your meal. </p>
+            <a href="#reservation" class="btn btn-warning">
+                Book a Table</a>
+        </div>
+    </div>
+</section>
+
+<!-- About Us -->
+<section id="about" class="about section-padding">
+    <div class="container">
+        <div class="row align-items-center">
+            <div class="col-md-6">
+              <p class="title"> ABOUT US</p>
+                <h2> Welcome to <span>Ember</span></h2>
+                <p>Ember is a simple modern restaurant where good food and good people come together.We prepare fresh meals using quality
+                    ingredients and traditional cooking methods.</p>
+                <p>You are having dinner with your family or meeting friends, Ember is a
+                    comfortable place to enjoy your time.</p>
+                <a href="#menu" class="btn btn-dark">View Menu</a>
+            </div>
+            <div class="col-md-6 mt-4 mt-md-0">
+                <img
+                    src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=900&q=80" class="about-img" alt="No Image">
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+<!--Menu -->
+
+<section id="menu" class="menu section-padding">
+    <div class="container">
+        <div class="text-center section-title">
+            <p class="title"> OUR MENU</p>
+            <h2>Popular <span>Dishes</span></h2>
+            <p>Some of our customer's favourite dishes. </p>
+        </div>
+        <div class="row g-4">
+
+            <!-- Item 1 -->
+            <div class="col-md-4">
+                <div class="food-card">
+                    <img
+                        src="https://images.unsplash.com/photo-1544025162-d76694265947?auto=format&fit=crop&w=700&q=80"
+                        alt="NO Image">
+                    <div class="food-content">
+                        <h4> Grilled Steak </h4>
+                        <p> Tender grilled steak served with vegetables and sauce. </p>
+                        <strong>₹650 </strong>
+                    </div>
+                </div>
+            </div>
+            <!-- Item 2 -->
+            <div class="col-md-4">
+                <div class="food-card">
+                    <img src="https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?auto=format&fit=crop&w=700&q=80"
+                        alt="No image">
+                    <div class="food-content">
+                        <h4>Ember Pizza </h4>
+                        <p> Fresh vegetables, cheese and herbs on a crispy base.</p>
+                       <strong> ₹450 </strong>
+                    </div>
+                </div>
+            </div>
+            <!-- Item 3 -->
+            <div class="col-md-4">
+                <div class="food-card">
+                <img src="https://images.unsplash.com/photo-1551024506-0bccd828d307?auto=format&fit=crop&w=700&q=80" alt="No image">
+                    <div class="food-content">
+                        <h4>Chocolate Dessert </h4>
+                        <p>A sweet chocolate dessert to finish your meal.</p>
+                        <strong> ₹280 </strong>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Reservation-->
+<section id="reservation" class="reservation section-padding">
+    <div class="container">
+        <div class="reservation-box">
+            <div class="text-center">
+                <p class="title"> RESERVATION</p>
+                <h2>Book Your <span>Table</span></h2>
+                <p> Fill in the details below to reserve your table.</p>
+            </div>
+            <form>
+                <div class="row g-3">
+                    <div class="col-md-6">
+                        <label> Name</label>
+                        <input type="text" class="form-control" placeholder="Enter your name">
+                    </div>
+
+                    <div class="col-md-6">
+                        <label> Phone </label>
+                        <input type="tel" class="form-control" placeholder="Enter phone number" >
+                    </div>
+                    <div class="col-md-6">
+                        <label> Date</label>
+                        <input type="date" class="form-control">
+                    </div>
+                    <div class="col-md-6">
+                        <label>Number of Guests </label>
+                        <select class="form-select">
+                            <option> Select Guests </option>
+                            <option>2 Guests</option>
+                            <option> 3 Guests </option>
+                            <option>4 Guests</option>
+                        </select>
+                    </div>
+                  <div class="col-12 text-center">
+                        <button type="submit"  class="btn btn-warning">
+                            <i class="fa-solid fa-calendar-check"></i> Reserve Now
+                        </button>
+                    </div>
+                </div>
+            </form>
+        </div>
+    </div>
+</section>
+
+<!-- Reviews -->
+
+<section class="reviews section-padding">
+    <div class="container">
+        <div class="text-center section-title">
+            <p class="title">REVIEWS </p>
+            <h2>
+                What Our <span>Guests Say</span>
+            </h2>
+        </div>
+
+        <div class="row g-4">
+            <div class="col-md-4">
+                <div class="review-box">
+                    <p>"The food was really tasty and the staff were very friendly. I would definitely visit again." </p>
+                    <h5>- Ananya </h5>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="review-box">
+                    <p> "Nice atmosphere and good food. It is a great place to have dinner with family." </p>
+                    <h5> - Rahul </h5>
+                </div>
+            </div>
+
+            <div class="col-md-4">
+                <div class="review-box">
+                    <p>"I enjoyed the pizza and dessert.The restaurant is clean andcomfortable." </p>
+                    <h5>  - Meera </h5>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!--Gallery-->
+<section id="gallery" class="gallery section-padding">
+    <div class="container">
+      <div class="text-center section-title">
+      <p class="title"> GALLERY</p>
+            <h2>Our <span>Restaurant</span></h2>
+        </div>
+        <div class="row g-3">
+            <div class="col-md-6">
+                <img
+                    src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=900&q=80" class="gallery-img"
+                    alt="No IMAGE">
+            </div>
+            <div class="col-md-3">
+
+                <img
+                    src="https://images.unsplash.com/photo-1515003197210-e0cd71810b5f?auto=format&fit=crop&w=600&q=80" class="gallery-img"
+                    alt="No IMAGE" >
+            </div>
+            <div class="col-md-3">
+                <img
+                    src="https://images.unsplash.com/photo-1559339352-11d035aa65de?auto=format&fit=crop&w=600&q=80"class="gallery-img"
+                    alt="No IMAGE" >
+            </div>
+        </div>
+    </div>
+</section>
+<!--Footer-->
+<footer id="contact">
+    <div class="container">
+        <div class="row g-4">
+            <div class="col-md-5">
+                <h3><i class="fa-solid fa-fire"></i> Ember</h3>
+                <p>Good food, good people and good moments.</p>
+            </div>
+            <div class="col-md-3">
+                <h5> Contact Us </h5>
+                <p> <i class="fa-solid fa-phone"></i> +91 12567934 </p>
+                <p> <i class="fa-solid fa-envelope"></i> hello@ember.com</p>
+            </div>
+            <div class="col-md-4">
+                <h5> Opening Hours </h5>
+                <p>Monday - Sunday</p>
+                <p>
+                    5:30 PM - 11:00 PM
+                </p>
+            </div>
+        </div>
+        <hr>
+       <p class="copyright">
+            © 2026 Ember Restaurant. All Rights Reserved.
+        </p>
+    </div>
+</footer>
+<script
+        src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js">
+ </script>
+
+</body>
+</html>
